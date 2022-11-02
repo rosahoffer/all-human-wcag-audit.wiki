@@ -23,9 +23,21 @@ De pagina werkt onwijs goed met het TAB-element. Je komt goed door de navigatieb
 
 **Interactieve bedieningselementen zijn focusbaar**
 
-De navigatiebalk wordt met TAB gefocust. Dit is heel fijn zodat je weet waar je precies bent op de pagina. Ook worden alle knoppen op de pagina een andere kleur als je erop staat.
+De navigatiebalk wordt met TAB gefocust. Dit is heel fijn zodat je weet waar je precies bent op de pagina. Ook worden alle knoppen op de pagina een andere kleur als je erop staat. Alleen vind ik het wel jammer dat je met de TAB knop niet op de subpagina's van de navigatiebalk kunt komen.
 
 **De gebruiker zit niet per ongeluk vast in een regio van de website**
 
 In geen enkel element komt de gebruiker vast te zitten op de pagina.
+
+**Interactieve elementen met de screenreader**
+
+De screenreader werkt goed op de website. Hij vertelt netjes dat het een link en de titel van de link. De afbeeldingen op de website mogen wel beter omschreven worden, want dit zijn redelijke onduidelijke namen.
+
+**Koppen en oriëntatiepunten**
+
+Als ik de website inspecteer kom ik een duidelijke hierarchie tegen, ik kan de code goed lezen, omdat er goed wordt aangegeven waar de header, nav, footer etc. is door uncommend titels.
+
+Na deze uitgevoerde testen vind ik de website van Heineken erg toegankelijk. Met de muis kan je de hele website goed doorkomen en met de tab gaat dit ook erg goed. Ook is werkt de pagina redelijk goed met de screenreader.
+
+
 
